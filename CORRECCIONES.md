@@ -12,9 +12,9 @@ Se encontraron los problemas siguientes, que esta versión corrige. Cada correcc
 | `Heraldo-de-la-mujer-Aug-1919_p003`, `p008`, `p009`, `p010`, `p011`, `p014`, `p015`, `p016` y `p020` (.xml) | Cada XML tenía el número de otra página; el número correcto es el de su `imageFilename` en Transkribus (p003 → p008, p008 → p009, p009 → p010, p010 → p011, p011 → p014, p014 → p015, p015 → p016, p016 → p020, p020 → p022). | Se renombran al número de la página que transcriben. |
 | `Heraldo-de-la-mujer-Aug-1919_p001.xml`, `p002.xml` y `p022.xml` (originales) | Son copias de las transcripciones de `Semana-1949-02-10_p005`, `p006` y `p033`, que ya están en el corpus. | Se eliminan. |
 | `Heraldo-de-la-mujer-Aug-1919_p001.jpg`, `p002.jpg` y `p003.jpg` | Tras la corrección se quedan sin transcripción. | Se retiran. |
-| `Hispanidad-4-Abril-1940-P12` (.xml y .jpg) | La imagen es una copia exacta de `Hispanidad-5-Mayo-1940-P12.jpg` (sumario del número de mayo); la imagen de la página transcrita no está en el repositorio. | Se retira la pareja. Puede volver a incluirse exportando de Transkribus la imagen correcta. |
+| `Hispanidad-4-Abril-1940-P12.jpg` | La imagen era una copia exacta de `Hispanidad-5-Mayo-1940-P12.jpg` (sumario del número de mayo); la imagen de la página transcrita no estaba en el repositorio. | Se sustituye por la imagen correcta, exportada de Transkribus (docId 931256, pageId 35382508, imagen `0012_p012.jpg`, 6904 × 9325 px). Coincide con el nombre, las dimensiones y la versión (tsid 295958132) que guarda el XML, y las 114 líneas transcritas caen sobre el texto impreso. El XML y las transcripciones de página y de línea no cambian. |
 
-Resultado: 619 páginas (antes 623).
+Resultado: 620 páginas (antes 623).
 
 ## Corpus de pruebas
 
